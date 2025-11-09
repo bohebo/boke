@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>扫雷游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>扫雷游戏</h1>
+        
+        <div class="game-info">
+            <div class="difficulty-selector">
+                <label for="difficulty">难度选择：</label>
+                <select id="difficulty">
+                    <option value="easy">简单 (9x9, 10个地雷)</option>
+                    <option value="medium">中等 (16x16, 40个地雷)</option>
+                    <option value="hard">困难 (30x16, 99个地雷)</option>
+                </select>
+            </div>
+            
+            <div class="game-stats">
+                <div class="stat-item">
+                    <span class="stat-label">剩余地雷：</span>
+                    <span id="mines-left" class="stat-value">10</span>
+                </div>
+                <button id="reset-button" class="reset-button">重新开始</button>
+                <div class="stat-item">
+                    <span class="stat-label">用时：</span>
+                    <span id="timer" class="stat-value">0</span>
+                </div>
+            </div>
+        </div>
+        
+        <div id="game-board" class="game-board">
+            <!-- 游戏棋盘将由JavaScript动态生成 -->
+        </div>
+        
+        <div id="game-message" class="game-message">
+            <!-- 游戏消息将在这里显示 -->
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
